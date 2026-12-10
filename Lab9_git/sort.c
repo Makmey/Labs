@@ -10,3 +10,8 @@ void bubble_sort(int *arr, int n) {
         }
     }
 }
+int main(){
+    int a[] = {8, 6, 4, 2, 7, 3, 1};
+
+    bubble_sort(a,sizeof(a));
+}
